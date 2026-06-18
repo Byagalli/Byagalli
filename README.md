@@ -38,5 +38,5 @@
 
 ## Contact
 
-- Email: your-email@gmail.com
-- LinkedIn: Add LinkedIn URL
+- Email: ganeshbyagalli@gmail.com
+- LinkedIn: https://www.linkedin.com/in/ganesh-byagalli/
