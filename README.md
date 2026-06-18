@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm Ganesh Byagalli 👋
 
-<!--
-**Byagalli/Byagalli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE (2026)
 
-Here are some ideas to get you started:
+💻 Full Stack Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Interested in Backend Engineering, Distributed Systems, and AI
+
+## Tech Stack
+
+- C++
+- JavaScript
+- React.js
+- Node.js
+- Express.js
+- PostgreSQL
+- Redis
+- Docker
+- Git
+
+## Featured Projects
+
+### Sentinel – Security & Monitoring System
+- Centralized Logging
+- Real-Time Metrics
+- AI Root Cause Analysis
+- Redis + PostgreSQL Pipeline
+
+### Move It – Relocation Services
+- React Frontend
+- Node.js Backend
+- MongoDB Database
+
+## Coding Profiles
+
+- LeetCode: Add your profile link
+- GitHub: https://github.com/Byagalli
+
+## Contact
+
+- Email: your-email@gmail.com
+- LinkedIn: Add LinkedIn URL
